@@ -20,7 +20,6 @@ Nuggets Finder's aim is to help identify sequences of calls with interesting fin
 - Export to Enlighten. Creates an Enlighten view with the transaction snippet and the objects' details
 - Filter view with Viewing Options. Easily identify the most relevant nugget by filtering on number of distinct languages, links in loop, chain's length, distinct violations and rules' weights and criticality
 
-
 ## CAST AIP compatibility
 
 ### This extension is compatible with:
@@ -28,6 +27,9 @@ Any version of CAST
 
 ### Supported DBMS servers
 Only on CSS 
+
+### Java Version
+Java 8 or superior
 
 ## Bug Fix List
 * None so far
