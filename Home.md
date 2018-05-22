@@ -16,9 +16,24 @@ Nuggets Finder's aim is to help identify sequences of calls with interesting fin
 - Define starting points (Typically transactions end-points: tables, REST calls, Queue calls, etc. Entry-points can be used too but search direction need to be reversed in that case)
 - Run. Options include metrics to be considered (by health factor), max depth and search direction
 
+![](https://raw.githubusercontent.com/CAST-Extend/com.castsoftware.uc.nuggets-finder/master/Screenshots/Running.PNG)
+
+![](https://raw.githubusercontent.com/CAST-Extend/com.castsoftware.uc.nuggets-finder/master/Screenshots/Results%20-%20NF.PNG)
+
+Double-click on an element to see the details
+
+![](https://raw.githubusercontent.com/CAST-Extend/com.castsoftware.uc.nuggets-finder/master/Screenshots/Details.PNG)
+
 **Additional Features:**
-- Export to Enlighten. Creates an Enlighten view with the transaction snippet and the objects' details
 - Filter view with Viewing Options. Easily identify the most relevant nugget by filtering on number of distinct languages, links in loop, chain's length, distinct violations and rules' weights and criticality
+
+![](https://raw.githubusercontent.com/CAST-Extend/com.castsoftware.uc.nuggets-finder/master/Screenshots/Filters.PNG)
+
+Note: Filters can hide all elements (bottom right would display "Showing 0 out of x"). In that case, lower filters to see results (Languages -> 1, Links in Loop -> 0 and Distinct Violations -> 1 should do the trick)
+
+- Export to Enlighten. Creates an Enlighten view with the transaction snippet and the objects' details
+
+![](https://raw.githubusercontent.com/CAST-Extend/com.castsoftware.uc.nuggets-finder/master/Screenshots/Results%20-%20Enlighten.png)
 
 ## CAST AIP compatibility
 
