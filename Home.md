@@ -29,7 +29,7 @@ Double-click on an element to see the details
 
 ![](https://raw.githubusercontent.com/CAST-Extend/com.castsoftware.uc.nuggets-finder/master/Screenshots/Filters.PNG)
 
-Note: Filters can hide all elements (bottom right would display "Showing 0 out of x"). In that case, lower filters to see results (Languages -> 1, Links in Loop -> 0 and Distinct Violations -> 1 should do the trick)
+_Note: Filters can hide all elements (bottom right would display "Showing 0 out of x"). In that case, lower filters to see results (Languages -> 1, Links in Loop -> 0 and Distinct Violations -> 1 should do the trick)_
 
 - Export to Enlighten. Creates an Enlighten view with the transaction snippet and the objects' details
 
