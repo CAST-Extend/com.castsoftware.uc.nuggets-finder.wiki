@@ -1,4 +1,4 @@
-# Nuggets Finder, v1.0.2 alpha
+# Nuggets Finder, v1.0.3 alpha
 
 The extension is delivered as-is and The extension is published under GNU LGPL v3 open source license.
 
@@ -47,7 +47,9 @@ Only on CSS
 Java 8 or superior
 
 ## Bug Fix List
-* None so far
+1.0.3
+Bug fix: downward search direction was not working
+Added message box when filters are hiding all results
 
 ## Download and installation instructions
 
